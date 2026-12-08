@@ -1,4 +1,4 @@
-<img src="./profile-capabilities-pink.svg" width="100%" alt="CybersecurityMom: a human-centered technology network connecting cybersecurity, responsible AI, AI evaluation, cloud, education, and building." />
+<img src="./profile-capabilities.svg" width="100%" alt="CybersecurityMom: a human-centered technology network connecting cybersecurity, responsible AI, AI evaluation, cloud, education, and building." />
 
 # Hi, I’m Aqueelah “CybersecurityMom” Emanuel 👋🏾
 
