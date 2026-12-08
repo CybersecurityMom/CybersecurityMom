@@ -1,51 +1,26 @@
-<img src="./profile-capabilities-larger-text.svg" width="100%" alt="CybersecurityMom: a human-centered technology network connecting cybersecurity, responsible AI, AI evaluation, cloud, education, and building." />
+<img src="./profile-capabilities-larger-text.svg" width="100%" alt="Human-centered technology connects cybersecurity, responsible AI, AI evaluation, cloud, advisory and education, and product quality." />
 
 # Hi, I’m Aqueelah “CybersecurityMom” Emanuel 👋🏾
 
-I’m a **Cybersecurity Analyst, AI Safety & Responsible AI practitioner, educator, and Founding CEO of AQ’S CORNER**, where I build practical tools, education, and safeguards that help people and organizations use technology more safely and responsibly.
+**What happens when a system gets it wrong, and who has to deal with it?**
 
-My work sits at the intersection of **cybersecurity, AI safety, human-centered technology, risk, and education**. I’m especially interested in turning complex security and AI concepts into systems, tools, and experiences people can actually understand and use.
+That question follows me from software testing and cybersecurity into AI evaluation. I test how technology behaves when real people use it, document where it breaks down, and turn what I learn into clearer guidance, better tests, and practical safeguards.
 
-## 🛡️ What I Bring
+I’m the founder of **AQ’S Corner**, where I help businesses make informed decisions about AI use and create practical technology education for families, older adults, and community organizations.
 
-**Cybersecurity & Risk:** Experience across incident response, security planning, governance, compliance, cloud environments, and NIST frameworks including **NIST SP 800-53, 800-37, and 800-61**.
+## Selected work
 
-**AI Safety & Responsible AI:** Building and evaluating practical guardrails around **human oversight, transparency, data minimization, evidence, responsible use, and AI-assisted decision-making**.
+- **AI product assessment:** Wrote a 22-page assessment with 26 findings and observations, supported by screenshots, severity ratings, and recommended fixes. I looked at usability, conversation continuity, data minimization, and when the product should hand off to a person.
+- **AI evaluation and independent research:** Evaluate model outputs on contract for accuracy, consistency, and instruction-following. In my published age-bias study, I analyzed 200 responses across 20 scenarios and two AI platforms and shared the method, evidence, and limitations.
+- **Responsible AI for business:** Authored an 18-page AI governance and acceptable-use policy for a small business. It translates responsible-use principles into guidance people can use in their day-to-day work.
+- **AQ’S Corner Golden Shield™:** I create books and lead hands-on workshops that help older adults spot scams, verify what they see and hear, and make safer decisions about AI and other digital tools. The program builds on what participants already know.
 
-**AI Evaluation & QA:** Applying my background in software testing and quality assurance to **AI response evaluation, rubric development, deterministic rules, edge cases, and human-centered testing**.
+## What I bring to a team
 
-**Human-Centered Development:** Building AI-assisted web tools and prototypes that prioritize usability, clear limitations, privacy, and meaningful human control.
+I bring a software tester’s eye for edge cases, a cybersecurity practitioner’s habit of asking what can go wrong, and an educator’s instinct for making the answer useful. I’m interested in AI evaluation, product quality, and responsible AI work where good evidence can change what a team builds, how it tests, or what safeguards it puts in place.
 
-**Cybersecurity Education:** Designing workshops, books, programs, and interactive experiences that make digital safety approachable for **youth, families, older adults, educators, and organizations**.
-
-## 🚀 What I’m Building
-
-My current projects explore what happens when **cybersecurity, responsible AI, human-centered design, and practical development meet**.
-
-Recent work includes tools for **cybersecurity and AI readiness, employment-opportunity safety, parent awareness of youth digital platforms, and responsible technology decision-making**.
-
-My projects intentionally emphasize **clear guardrails, human oversight, transparency, privacy, and practical risk reduction** rather than technology for technology’s sake.
-
-## 💡 What Drives My Work
-
-I believe technology should not only be powerful. **It should be understandable, accountable, and designed around the people who actually have to use it.**
-
-That principle connects everything I build, from cybersecurity education to AI evaluation and safety-focused tools.
-
-## Who I Work With
-
-**Employers** who value human-centered cybersecurity, responsible AI, thoughtful evaluation, and clear communication.
-
-**Partners and organizations** ready to co-create practical resources, workshops, tools, and learning experiences that make technology safer and easier to understand.
-
-**Families, educators, small businesses, and community organizations** who believe cybersecurity and AI safety should *empower*, not intimidate.
-
----
+Through **AQ’S Corner**, I work with businesses and community partners on AI literacy, responsible-use guidance, and digital safety education.
 
 **Protection should feel like power, not panic.**
 
-🌐 **AQ’S CORNER:** [https://aqscorner.com](https://aqscorner.com)
-
-<!--
-CybersecurityMom/CybersecurityMom is a special repository because its README.md appears on your GitHub profile.
--->
+[Explore AQ’S Corner](https://aqscorner.com)
